@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+*.db
+_smoke.py
+.env
+uploads/
+.pytest_cache/
+_smoke2.py
+_smoke3.py

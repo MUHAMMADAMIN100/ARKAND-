@@ -1,0 +1,32 @@
+# ---- Зависимости и сборки ----
+node_modules/
+dist/
+build/
+.vite/
+
+# ---- Python ----
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# ---- Секреты и окружение ----
+.env
+.env.*
+!.env.example
+
+# ---- Данные / загрузки ----
+*.db
+*.sqlite3
+uploads/
+
+# ---- Тестовые скрипты (локальные смоуки) ----
+_smoke*.py
+
+# ---- Разное ----
+.DS_Store
+*.log
+Thumbs.db
+.idea/
+.vscode/
