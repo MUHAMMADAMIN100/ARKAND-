@@ -24,9 +24,12 @@
   filter: blur(10px);
 }
 .login__logo {
-  height: 40px;
+  height: 46px;
   width: auto;
-  filter: drop-shadow(0 4px 14px rgba(0, 0, 0, 0.4));
+  align-self: flex-start; /* не растягивать логотип на всю ширину flex-колонки */
+  object-fit: contain;
+  /* тёмный логотип на тёмно-бордовом фоне не читается → делаем белым для контраста */
+  filter: brightness(0) invert(1) drop-shadow(0 6px 18px rgba(0, 0, 0, 0.45));
   position: relative;
   z-index: 1;
 }
